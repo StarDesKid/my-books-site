@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Мої улюблені книги</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Мої улюблені книги</h1>
+        <nav>
+            <a href="#why">Чому читаю</a>
+            <a href="#top-books">Топ книг</a>
+            <a href="#genres">Жанри</a>
+            <a href="#covers">Обкладинки</a>
+            <a href="#info">Таблиця</a>
+            <a href="#feedback">Відгук</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="content">
+            <h2 id="why">Чому я люблю читати</h2>
+            <p><i>Читання книг</i> приносить мені велике задоволення. Це дає можливість зануритися в <span class="badge">нові світи</span>, <i>дізнатися</i> багато цікавого та <mark>розвивати</mark> свою <b>уяву</b>.</p>
+
+            <h2 id="top-books">Мої улюблені книги</h2>
+            <ol>
+                <li>Володар перснів — Дж. Р. Р. Толкін</li>
+                <li>Гаррі Поттер і філософський камінь — Дж. К. Ролінг</li>
+                <li>1984 — Джордж Орвелл</li>
+            </ol>
+
+            <h2 id="genres">Жанри, які я люблю</h2>
+            <ul>
+                <li>Фентезі</li>
+                <li>Наукова фантастика</li>
+                <li>Детективи</li>
+            </ul>
+
+            <h2 id="covers">Обкладинки книг</h2>
+            <div class="gallery">
+                <<img src="https://upload.wikimedia.org/wikipedia/uk/a/a3/The_Return_of_the_King.jpg" alt="Володар перснів" width="180" height="270">
+    <img src="https://upload.wikimedia.org/wikipedia/uk/1/15/Harry_Potter_and_the_Philosopher%27s_Stone_Book_Cover.jpg" alt="Гаррі Поттер" width="180" height="270">
+    <img src="https://upload.wikimedia.org/wikipedia/uk/c/c3/1984first.jpg" alt="1984" width="180" height="270">
+            </div>
+
+            <h2 id="info">Інформація про книги</h2>
+            <table>
+                <tr>
+                    <th>Назва книги</th>
+                    <th>Автор</th>
+                    <th>Жанр</th>
+                </tr>
+                <tr>
+                    <td>Володар перснів</td>
+                    <td>Дж. Р. Р. Толкін</td>
+                    <td>Фентезі</td>
+                </tr>
+                <tr>
+                    <td>Гаррі Поттер і філософський камінь</td>
+                    <td>Дж. К. Ролінг</td>
+                    <td>Фентезі</td>
+                </tr>
+                <tr>
+                    <td>1984</td>
+                    <td>Джордж Орвелл</td>
+                    <td>Наукова фантастика</td>
+                </tr>
+            </table>
+        </section>
+
+        <aside class="sidebar">
+            <h2>Де купити ці книги</h2>
+            <p>Ці книги можна придбати в українських інтернет-книгарнях або взяти почитати в бібліотеці:</p>
+            <ul>
+                <li><a href="https://www.yakaboo.ua/" target="_blank">Книгарня Yakaboo</a></li>
+                <li><a href="https://book-ye.com.ua/" target="_blank">Книгарня «Є»</a></li>
+                <li><a href="https://starylev.com.ua/" target="_blank">Видавництво Старого Лева</a></li>
+            </ul>
+
+            <h2 id="feedback">Зворотний зв’язок</h2>
+            <form>
+                <label for="userName">Ваше ім’я:</label>
+                <input type="text" id="userName" placeholder="Введіть ім'я">
+
+                <label for="favGenre">Улюблений жанр:</label>
+                <select id="favGenre">
+                    <option value="fantasy">Фентезі</option>
+                    <option value="scifi">Наукова фантастика</option>
+                    <option value="detective">Детективи</option>
+                </select>
+
+                <label for="comment">Порадьте книгу:</label>
+                <textarea id="comment" rows="3" placeholder="Напишіть назву книги..."></textarea>
+
+                <button type="submit">Відправити</button>
+            </form>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2026 Мої улюблені книги | Створено на уроці інформатики у 8 класі</p>
+    </footer>
+
+</body>
+</html>
